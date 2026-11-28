@@ -1,7 +1,7 @@
 ---
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/
 
-title: "Cell-Penetrating Peptides(CPPs) and Drug Delivery"
+title: "Membrane-Active Peptides and Lipid Membrane Interactions"
 summary: ""
 
 authors: []
@@ -49,4 +49,6 @@ slides: ""
 #projectimagecaptionshort: ""
 
 ---
-Cell-Penetrating Peptides (CPPs) possess the remarkable ability to deliver pharmacologically active compounds—such as proteins, plasmid DNA, liposomes, and nanoparticles—into cells, offering a promising avenue for future therapeutic applications. However, the exact pathways underlying their cellular uptake remain a subject of ongoing debate. Our research focuses on studying multiple CPPs to uncover their unique transport mechanisms and shed light on their interactions with various lipid molecules.
+Membrane-active peptides interact with lipid membranes in diverse ways. Some cross membranes, while others alter membrane structure or increase membrane permeability. Our research uses molecular simulations to investigate how peptide properties and membrane composition influence these behaviors. We compare peptides with distinct modes of membrane activity, including cell-penetrating peptides such as nona-arginine (R9) and membrane-permeabilizing peptides such as melittin. By examining how these peptides bind to, insert into, and interact with lipid bilayers, we aim to understand the molecular mechanisms that govern peptide translocation and membrane permeabilization.
+
+
